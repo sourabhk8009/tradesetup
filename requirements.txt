@@ -1,0 +1,4 @@
+growwapi
+python-dotenv
+pandas
+numpy
